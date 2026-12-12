@@ -1,0 +1,16 @@
+Started by user Anusha Neelagund
+Running as SYSTEM
+Building in workspace C:\ProgramData\Jenkins\.jenkins\workspace\MyFirstProject
+[MyFirstProject] $ cmd /c call C:\Windows\TEMP\jenkins10508720851327208122.bat
+
+C:\ProgramData\Jenkins\.jenkins\workspace\MyFirstProject>echo Hello World! 
+Hello World!
+
+C:\ProgramData\Jenkins\.jenkins\workspace\MyFirstProject>echo Welcome to Jenkins 
+Welcome to Jenkins
+
+C:\ProgramData\Jenkins\.jenkins\workspace\MyFirstProject>echo My first Jenkins project 
+My first Jenkins project
+
+C:\ProgramData\Jenkins\.jenkins\workspace\MyFirstProject>exit 0 
+Finished: SUCCESS
